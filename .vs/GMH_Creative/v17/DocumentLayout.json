@@ -1,0 +1,292 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|c:\\users\\cep-tarda\\desktop\\projecte intermodular 1\\projecte intermodular 1\\api\\gmh_creative\\gmh_creative\\models\\bd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|solutionrelative:gmh_creative\\models\\bd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|c:\\users\\cep-tarda\\desktop\\projecte intermodular 1\\projecte intermodular 1\\api\\gmh_creative\\gmh_creative\\models\\proyectos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|solutionrelative:gmh_creative\\models\\proyectos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|c:\\users\\cep-tarda\\desktop\\projecte intermodular 1\\projecte intermodular 1\\api\\gmh_creative\\gmh_creative\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|solutionrelative:gmh_creative\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|c:\\users\\cep-tarda\\desktop\\projecte intermodular 1\\projecte intermodular 1\\api\\gmh_creative\\gmh_creative\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|solutionrelative:gmh_creative\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|c:\\users\\cep-tarda\\desktop\\projecte intermodular 1\\projecte intermodular 1\\api\\gmh_creative\\gmh_creative\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|solutionrelative:gmh_creative\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|c:\\users\\cep-tarda\\desktop\\projecte intermodular 1\\projecte intermodular 1\\api\\gmh_creative\\gmh_creative\\controllers\\asignacion_tareascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|solutionrelative:gmh_creative\\controllers\\asignacion_tareascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|c:\\users\\cep-tarda\\desktop\\projecte intermodular 1\\projecte intermodular 1\\api\\gmh_creative\\gmh_creative\\controllers\\usuarios_proyectoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|solutionrelative:gmh_creative\\controllers\\usuarios_proyectoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|c:\\users\\cep-tarda\\desktop\\projecte intermodular 1\\projecte intermodular 1\\api\\gmh_creative\\gmh_creative\\controllers\\tareascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|solutionrelative:gmh_creative\\controllers\\tareascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|c:\\users\\cep-tarda\\desktop\\projecte intermodular 1\\projecte intermodular 1\\api\\gmh_creative\\gmh_creative\\controllers\\proyectocontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|solutionrelative:gmh_creative\\controllers\\proyectocontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|c:\\users\\cep-tarda\\desktop\\projecte intermodular 1\\projecte intermodular 1\\api\\gmh_creative\\gmh_creative\\controllers\\usuarios_controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|solutionrelative:gmh_creative\\controllers\\usuarios_controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|c:\\users\\cep-tarda\\desktop\\projecte intermodular 1\\projecte intermodular 1\\api\\gmh_creative\\gmh_creative\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|solutionrelative:gmh_creative\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|c:\\users\\cep-tarda\\desktop\\projecte intermodular 1\\projecte intermodular 1\\api\\gmh_creative\\gmh_creative\\models\\asignaciones_tareas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|solutionrelative:gmh_creative\\models\\asignaciones_tareas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|c:\\users\\cep-tarda\\desktop\\projecte intermodular 1\\projecte intermodular 1\\api\\gmh_creative\\gmh_creative\\models\\usuarios_proyectos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|solutionrelative:gmh_creative\\models\\usuarios_proyectos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|c:\\users\\cep-tarda\\desktop\\projecte intermodular 1\\projecte intermodular 1\\api\\gmh_creative\\gmh_creative\\models\\tareas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|solutionrelative:gmh_creative\\models\\tareas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|c:\\users\\cep-tarda\\desktop\\projecte intermodular 1\\projecte intermodular 1\\api\\gmh_creative\\gmh_creative\\models\\usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|solutionrelative:gmh_creative\\models\\usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|c:\\users\\cep-tarda\\desktop\\projecte intermodular 1\\projecte intermodular 1\\api\\gmh_creative\\gmh_creative\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|solutionrelative:gmh_creative\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\appsettings.json",
+              "RelativeDocumentMoniker": "GMH_Creative\\appsettings.json",
+              "ToolTip": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\appsettings.json",
+              "RelativeToolTip": "GMH_Creative\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-04T16:30:08.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Asignacion_TareasController.cs",
+              "DocumentMoniker": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\Controllers\\Asignacion_TareasController.cs",
+              "RelativeDocumentMoniker": "GMH_Creative\\Controllers\\Asignacion_TareasController.cs",
+              "ToolTip": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\Controllers\\Asignacion_TareasController.cs",
+              "RelativeToolTip": "GMH_Creative\\Controllers\\Asignacion_TareasController.cs",
+              "ViewState": "AgIAALYAAAAAAAAAAAAwwOIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T16:29:54.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TareasController.cs",
+              "DocumentMoniker": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\Controllers\\TareasController.cs",
+              "RelativeDocumentMoniker": "GMH_Creative\\Controllers\\TareasController.cs",
+              "ToolTip": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\Controllers\\TareasController.cs",
+              "RelativeToolTip": "GMH_Creative\\Controllers\\TareasController.cs",
+              "ViewState": "AgIAANsAAAAAAAAAAAAwwAcBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T16:29:29.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProyectoControllers.cs",
+              "DocumentMoniker": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\Controllers\\ProyectoControllers.cs",
+              "RelativeDocumentMoniker": "GMH_Creative\\Controllers\\ProyectoControllers.cs",
+              "ToolTip": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\Controllers\\ProyectoControllers.cs",
+              "RelativeToolTip": "GMH_Creative\\Controllers\\ProyectoControllers.cs",
+              "ViewState": "AgIAAMAAAAAAAAAAAAAwwOwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T16:29:15.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RolesController.cs",
+              "DocumentMoniker": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\Controllers\\RolesController.cs",
+              "RelativeDocumentMoniker": "GMH_Creative\\Controllers\\RolesController.cs",
+              "ToolTip": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\Controllers\\RolesController.cs",
+              "RelativeToolTip": "GMH_Creative\\Controllers\\RolesController.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAwwNsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T16:21:09.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Asignaciones_Tareas.cs",
+              "DocumentMoniker": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\Models\\Asignaciones_Tareas.cs",
+              "RelativeDocumentMoniker": "GMH_Creative\\Models\\Asignaciones_Tareas.cs",
+              "ToolTip": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\Models\\Asignaciones_Tareas.cs",
+              "RelativeToolTip": "GMH_Creative\\Models\\Asignaciones_Tareas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T16:19:55.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Tareas.cs",
+              "DocumentMoniker": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\Models\\Tareas.cs",
+              "RelativeDocumentMoniker": "GMH_Creative\\Models\\Tareas.cs",
+              "ToolTip": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\Models\\Tareas.cs",
+              "RelativeToolTip": "GMH_Creative\\Models\\Tareas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T16:19:28.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Proyectos.cs",
+              "DocumentMoniker": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\Models\\Proyectos.cs",
+              "RelativeDocumentMoniker": "GMH_Creative\\Models\\Proyectos.cs",
+              "ToolTip": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\Models\\Proyectos.cs",
+              "RelativeToolTip": "GMH_Creative\\Models\\Proyectos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T16:18:33.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Usuarios_Proyectos.cs",
+              "DocumentMoniker": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\Models\\Usuarios_Proyectos.cs",
+              "RelativeDocumentMoniker": "GMH_Creative\\Models\\Usuarios_Proyectos.cs",
+              "ToolTip": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\Models\\Usuarios_Proyectos.cs",
+              "RelativeToolTip": "GMH_Creative\\Models\\Usuarios_Proyectos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T16:18:25.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Usuarios.cs",
+              "DocumentMoniker": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\Models\\Usuarios.cs",
+              "RelativeDocumentMoniker": "GMH_Creative\\Models\\Usuarios.cs",
+              "ToolTip": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\Models\\Usuarios.cs",
+              "RelativeToolTip": "GMH_Creative\\Models\\Usuarios.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T16:18:13.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BD.cs",
+              "DocumentMoniker": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\Models\\BD.cs",
+              "RelativeDocumentMoniker": "GMH_Creative\\Models\\BD.cs",
+              "ToolTip": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\Models\\BD.cs",
+              "RelativeToolTip": "GMH_Creative\\Models\\BD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T16:18:01.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "GMH_Creative\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\WeatherForecast.cs",
+              "RelativeToolTip": "GMH_Creative\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T15:54:07.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\Program.cs",
+              "RelativeDocumentMoniker": "GMH_Creative\\Program.cs",
+              "ToolTip": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\Program.cs",
+              "RelativeToolTip": "GMH_Creative\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T15:54:05.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Usuarios_controller.cs",
+              "DocumentMoniker": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\Controllers\\Usuarios_controller.cs",
+              "RelativeDocumentMoniker": "GMH_Creative\\Controllers\\Usuarios_controller.cs",
+              "ToolTip": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\Controllers\\Usuarios_controller.cs",
+              "RelativeToolTip": "GMH_Creative\\Controllers\\Usuarios_controller.cs",
+              "ViewState": "AgIAAMEAAAAAAAAAAAAwwO0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-04T17:33:11.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Usuarios_ProyectosController.cs",
+              "DocumentMoniker": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\Controllers\\Usuarios_ProyectosController.cs",
+              "RelativeDocumentMoniker": "GMH_Creative\\Controllers\\Usuarios_ProyectosController.cs",
+              "ToolTip": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\Controllers\\Usuarios_ProyectosController.cs",
+              "RelativeToolTip": "GMH_Creative\\Controllers\\Usuarios_ProyectosController.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAAAwwOEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-04T17:33:11.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "GMH_Creative\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "GMH_Creative\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-04T17:33:09.644Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

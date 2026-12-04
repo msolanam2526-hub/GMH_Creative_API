@@ -1,0 +1,10 @@
+@GMH_Creative_HostAddress = https://localhost:7106
+
+GET {{GMH_Creative_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{GMH_Creative_HostAddress}}/api/usuarios_controller
+
+###

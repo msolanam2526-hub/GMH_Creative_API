@@ -32,7 +32,7 @@
               "RelativeDocumentMoniker": "GMH_Creative\\Controllers\\UsuarioController.cs",
               "ToolTip": "C:\\Users\\CEP-TARDA\\Desktop\\GMH_Creative\\GMH_CreativeAPI\\GMH_Creative\\Controllers\\UsuarioController.cs",
               "RelativeToolTip": "GMH_Creative\\Controllers\\UsuarioController.cs",
-              "ViewState": "AgIAAJ4AAAAAAAAAAAAwwNMAAAAUAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-09T16:41:06.11Z",
               "EditorCaption": ""
@@ -47,8 +47,7 @@
               "RelativeToolTip": "GMH_Creative\\Models\\Usuario.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T16:33:25.654Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-09T16:33:25.654Z"
             },
             {
               "$type": "Document",
@@ -60,8 +59,7 @@
               "RelativeToolTip": "GMH_Creative\\Models\\BD.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T16:18:01.022Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-04T16:18:01.022Z"
             }
           ]
         }

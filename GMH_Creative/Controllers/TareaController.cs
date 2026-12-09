@@ -6,16 +6,16 @@ namespace GMH_Creative.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
-    public class TareasController : ControllerBase
+    public class TareaController : ControllerBase
     {
         // GET: api/Tareas
         [HttpGet]
-        public ActionResult<List<Tareas>> Get()
+        public ActionResult<List<Tarea>> Get()
         {
             string missatgeError = "";
-            ActionResult<List<Tareas>> result = null;
+            ActionResult<List<Tarea>> result = null;
             SqlDataReader reader;
-            List<Tareas> tareas = new List<Tareas>();
+            List<Tarea> tareas = new List<Tarea>();
 
             SqlCommand sqlCommand = new SqlCommand("SELECT * FROM TAREA", BD.Connexio);
 
@@ -27,7 +27,7 @@ namespace GMH_Creative.Controllers
 
                 while (reader.Read())
                 {
-                    Tareas tarea = new Tareas();
+                    Tarea tarea = new Tarea();
 
                     tarea.id_tarea = Convert.ToInt32(reader["id_tarea"]);
                     tarea.id_proyecto = Convert.ToInt32(reader["id_proyecto"]);
@@ -67,10 +67,10 @@ namespace GMH_Creative.Controllers
 
         // GET api/Tareas/5
         [HttpGet("{id}")]
-        public ActionResult<Tareas> Get(int id)
+        public ActionResult<Tarea> Get(int id)
         {
             string missatgeError = "";
-            ActionResult<Tareas> result = null;
+            ActionResult<Tarea> result = null;
             SqlDataReader reader;
 
             SqlCommand sqlCommand = new SqlCommand("SELECT * FROM TAREA WHERE id_tarea = @Id", BD.Connexio);
@@ -85,7 +85,7 @@ namespace GMH_Creative.Controllers
 
                 if (reader.Read())
                 {
-                    Tareas tarea = new Tareas();
+                    Tarea tarea = new Tarea();
 
                     tarea.id_tarea = Convert.ToInt32(reader["id_tarea"]);
                     tarea.id_proyecto = Convert.ToInt32(reader["id_proyecto"]);
@@ -127,7 +127,7 @@ namespace GMH_Creative.Controllers
 
         // POST api/Tareas
         [HttpPost]
-        public ActionResult Post(Tareas tarea)
+        public ActionResult Post(Tarea tarea)
         {
             string missatgeError = "";
             ActionResult result = null;
@@ -172,7 +172,7 @@ namespace GMH_Creative.Controllers
 
         // PUT api/Tareas/5
         [HttpPut("{id}")]
-        public ActionResult Put(int id, Tareas tarea)
+        public ActionResult Put(int id, Tarea tarea)
         {
             string missatgeError = "";
             ActionResult result = null;

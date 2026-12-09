@@ -1,15 +1,15 @@
 [
   {
-    "ContainingType": "GMH_Creative.Controllers.Asignacion_TareasController",
+    "ContainingType": "GMH_Creative.Controllers.AsignacionTareaController",
     "Method": "Get",
-    "RelativePath": "api/Asignacion_Tareas",
+    "RelativePath": "api/AsignacionTarea",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.List\u00601[[GMH_Creative.Models.Asignaciones_Tareas, GMH_Creative, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "System.Collections.Generic.List\u00601[[GMH_Creative.Models.AsignacionTarea, GMH_Creative, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -20,25 +20,25 @@
     ]
   },
   {
-    "ContainingType": "GMH_Creative.Controllers.Asignacion_TareasController",
+    "ContainingType": "GMH_Creative.Controllers.AsignacionTareaController",
     "Method": "Post",
-    "RelativePath": "api/Asignacion_Tareas",
+    "RelativePath": "api/AsignacionTarea",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
     "Parameters": [
       {
         "Name": "asignacion",
-        "Type": "GMH_Creative.Models.Asignaciones_Tareas",
+        "Type": "GMH_Creative.Models.AsignacionTarea",
         "IsRequired": true
       }
     ],
     "ReturnTypes": []
   },
   {
-    "ContainingType": "GMH_Creative.Controllers.Asignacion_TareasController",
+    "ContainingType": "GMH_Creative.Controllers.AsignacionTareaController",
     "Method": "Get",
-    "RelativePath": "api/Asignacion_Tareas/{id_tarea}/{id_usuario_proyecto}",
+    "RelativePath": "api/AsignacionTarea/{id_tarea}/{id_usuario_proyecto}",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -56,7 +56,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "GMH_Creative.Models.Asignaciones_Tareas",
+        "Type": "GMH_Creative.Models.AsignacionTarea",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -67,9 +67,9 @@
     ]
   },
   {
-    "ContainingType": "GMH_Creative.Controllers.Asignacion_TareasController",
+    "ContainingType": "GMH_Creative.Controllers.AsignacionTareaController",
     "Method": "Put",
-    "RelativePath": "api/Asignacion_Tareas/{id_tarea}/{id_usuario_proyecto}",
+    "RelativePath": "api/AsignacionTarea/{id_tarea}/{id_usuario_proyecto}",
     "HttpMethod": "PUT",
     "IsController": true,
     "Order": 0,
@@ -86,16 +86,16 @@
       },
       {
         "Name": "asignacion",
-        "Type": "GMH_Creative.Models.Asignaciones_Tareas",
+        "Type": "GMH_Creative.Models.AsignacionTarea",
         "IsRequired": true
       }
     ],
     "ReturnTypes": []
   },
   {
-    "ContainingType": "GMH_Creative.Controllers.Asignacion_TareasController",
+    "ContainingType": "GMH_Creative.Controllers.AsignacionTareaController",
     "Method": "Delete",
-    "RelativePath": "api/Asignacion_Tareas/{id_tarea}/{id_usuario_proyecto}",
+    "RelativePath": "api/AsignacionTarea/{id_tarea}/{id_usuario_proyecto}",
     "HttpMethod": "DELETE",
     "IsController": true,
     "Order": 0,
@@ -123,7 +123,7 @@
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.List\u00601[[GMH_Creative.Models.Proyectos, GMH_Creative, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "System.Collections.Generic.List\u00601[[GMH_Creative.Models.Proyecto, GMH_Creative, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -143,7 +143,7 @@
     "Parameters": [
       {
         "Name": "proyecto",
-        "Type": "GMH_Creative.Models.Proyectos",
+        "Type": "GMH_Creative.Models.Proyecto",
         "IsRequired": true
       }
     ],
@@ -165,7 +165,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "GMH_Creative.Models.Proyectos",
+        "Type": "GMH_Creative.Models.Proyecto",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -190,7 +190,7 @@
       },
       {
         "Name": "proyecto",
-        "Type": "GMH_Creative.Models.Proyectos",
+        "Type": "GMH_Creative.Models.Proyecto",
         "IsRequired": true
       }
     ],
@@ -213,16 +213,16 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "GMH_Creative.Controllers.RolesController",
+    "ContainingType": "GMH_Creative.Controllers.RolController",
     "Method": "Get",
-    "RelativePath": "api/Roles",
+    "RelativePath": "api/Rol",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.List\u00601[[GMH_Creative.Models.Roles, GMH_Creative, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "System.Collections.Generic.List\u00601[[GMH_Creative.Models.Rol, GMH_Creative, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -233,25 +233,25 @@
     ]
   },
   {
-    "ContainingType": "GMH_Creative.Controllers.RolesController",
+    "ContainingType": "GMH_Creative.Controllers.RolController",
     "Method": "Post",
-    "RelativePath": "api/Roles",
+    "RelativePath": "api/Rol",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
     "Parameters": [
       {
         "Name": "rol",
-        "Type": "GMH_Creative.Models.Roles",
+        "Type": "GMH_Creative.Models.Rol",
         "IsRequired": true
       }
     ],
     "ReturnTypes": []
   },
   {
-    "ContainingType": "GMH_Creative.Controllers.RolesController",
+    "ContainingType": "GMH_Creative.Controllers.RolController",
     "Method": "Get",
-    "RelativePath": "api/Roles/{id}",
+    "RelativePath": "api/Rol/{id}",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -264,7 +264,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "GMH_Creative.Models.Roles",
+        "Type": "GMH_Creative.Models.Rol",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -275,9 +275,9 @@
     ]
   },
   {
-    "ContainingType": "GMH_Creative.Controllers.RolesController",
+    "ContainingType": "GMH_Creative.Controllers.RolController",
     "Method": "Put",
-    "RelativePath": "api/Roles/{id}",
+    "RelativePath": "api/Rol/{id}",
     "HttpMethod": "PUT",
     "IsController": true,
     "Order": 0,
@@ -289,16 +289,16 @@
       },
       {
         "Name": "rol",
-        "Type": "GMH_Creative.Models.Roles",
+        "Type": "GMH_Creative.Models.Rol",
         "IsRequired": true
       }
     ],
     "ReturnTypes": []
   },
   {
-    "ContainingType": "GMH_Creative.Controllers.RolesController",
+    "ContainingType": "GMH_Creative.Controllers.RolController",
     "Method": "Delete",
-    "RelativePath": "api/Roles/{id}",
+    "RelativePath": "api/Rol/{id}",
     "HttpMethod": "DELETE",
     "IsController": true,
     "Order": 0,
@@ -312,16 +312,16 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "GMH_Creative.Controllers.TareasController",
+    "ContainingType": "GMH_Creative.Controllers.TareaController",
     "Method": "Get",
-    "RelativePath": "api/Tareas",
+    "RelativePath": "api/Tarea",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.List\u00601[[GMH_Creative.Models.Tareas, GMH_Creative, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "System.Collections.Generic.List\u00601[[GMH_Creative.Models.Tarea, GMH_Creative, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -332,25 +332,25 @@
     ]
   },
   {
-    "ContainingType": "GMH_Creative.Controllers.TareasController",
+    "ContainingType": "GMH_Creative.Controllers.TareaController",
     "Method": "Post",
-    "RelativePath": "api/Tareas",
+    "RelativePath": "api/Tarea",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
     "Parameters": [
       {
         "Name": "tarea",
-        "Type": "GMH_Creative.Models.Tareas",
+        "Type": "GMH_Creative.Models.Tarea",
         "IsRequired": true
       }
     ],
     "ReturnTypes": []
   },
   {
-    "ContainingType": "GMH_Creative.Controllers.TareasController",
+    "ContainingType": "GMH_Creative.Controllers.TareaController",
     "Method": "Get",
-    "RelativePath": "api/Tareas/{id}",
+    "RelativePath": "api/Tarea/{id}",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -363,7 +363,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "GMH_Creative.Models.Tareas",
+        "Type": "GMH_Creative.Models.Tarea",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -374,9 +374,9 @@
     ]
   },
   {
-    "ContainingType": "GMH_Creative.Controllers.TareasController",
+    "ContainingType": "GMH_Creative.Controllers.TareaController",
     "Method": "Put",
-    "RelativePath": "api/Tareas/{id}",
+    "RelativePath": "api/Tarea/{id}",
     "HttpMethod": "PUT",
     "IsController": true,
     "Order": 0,
@@ -388,16 +388,16 @@
       },
       {
         "Name": "tarea",
-        "Type": "GMH_Creative.Models.Tareas",
+        "Type": "GMH_Creative.Models.Tarea",
         "IsRequired": true
       }
     ],
     "ReturnTypes": []
   },
   {
-    "ContainingType": "GMH_Creative.Controllers.TareasController",
+    "ContainingType": "GMH_Creative.Controllers.TareaController",
     "Method": "Delete",
-    "RelativePath": "api/Tareas/{id}",
+    "RelativePath": "api/Tarea/{id}",
     "HttpMethod": "DELETE",
     "IsController": true,
     "Order": 0,
@@ -411,16 +411,16 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "GMH_Creative.Controllers.Usuarios_controller",
+    "ContainingType": "GMH_Creative.Controllers.UsuarioController",
     "Method": "Get",
-    "RelativePath": "api/Usuarios_",
+    "RelativePath": "api/Usuario",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.List\u00601[[GMH_Creative.Models.Usuarios, GMH_Creative, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "System.Collections.Generic.List\u00601[[GMH_Creative.Models.Usuario, GMH_Creative, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -431,25 +431,51 @@
     ]
   },
   {
-    "ContainingType": "GMH_Creative.Controllers.Usuarios_controller",
+    "ContainingType": "GMH_Creative.Controllers.UsuarioController",
     "Method": "Post",
-    "RelativePath": "api/Usuarios_",
+    "RelativePath": "api/Usuario",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
     "Parameters": [
       {
         "Name": "usuario",
-        "Type": "GMH_Creative.Models.Usuarios",
+        "Type": "GMH_Creative.Models.Usuario",
         "IsRequired": true
       }
     ],
     "ReturnTypes": []
   },
   {
-    "ContainingType": "GMH_Creative.Controllers.Usuarios_controller",
+    "ContainingType": "GMH_Creative.Controllers.UsuarioController",
     "Method": "Get",
-    "RelativePath": "api/Usuarios_/{id}",
+    "RelativePath": "api/Usuario/{email}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "email",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "GMH_Creative.Models.Usuario",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GMH_Creative.Controllers.UsuarioController",
+    "Method": "Get",
+    "RelativePath": "api/Usuario/{id}",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -462,7 +488,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "GMH_Creative.Models.Usuarios",
+        "Type": "GMH_Creative.Models.Usuario",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -473,9 +499,9 @@
     ]
   },
   {
-    "ContainingType": "GMH_Creative.Controllers.Usuarios_controller",
+    "ContainingType": "GMH_Creative.Controllers.UsuarioController",
     "Method": "Put",
-    "RelativePath": "api/Usuarios_/{id}",
+    "RelativePath": "api/Usuario/{id}",
     "HttpMethod": "PUT",
     "IsController": true,
     "Order": 0,
@@ -487,16 +513,16 @@
       },
       {
         "Name": "usuario",
-        "Type": "GMH_Creative.Models.Usuarios",
+        "Type": "GMH_Creative.Models.Usuario",
         "IsRequired": true
       }
     ],
     "ReturnTypes": []
   },
   {
-    "ContainingType": "GMH_Creative.Controllers.Usuarios_controller",
+    "ContainingType": "GMH_Creative.Controllers.UsuarioController",
     "Method": "Delete",
-    "RelativePath": "api/Usuarios_/{id}",
+    "RelativePath": "api/Usuario/{id}",
     "HttpMethod": "DELETE",
     "IsController": true,
     "Order": 0,
@@ -510,16 +536,32 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "GMH_Creative.Controllers.Usuarios_ProyectosController",
-    "Method": "Get",
-    "RelativePath": "api/Usuarios_Proyectos",
+    "ContainingType": "GMH_Creative.Controllers.UsuarioController",
+    "Method": "ComprobarContrasena",
+    "RelativePath": "api/Usuario/{nombre_usuario, contrasena_string}",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
-    "Parameters": [],
+    "Parameters": [
+      {
+        "Name": "email",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "contrasena_string",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "nombre_usuario, contrasena_string",
+        "Type": "",
+        "IsRequired": true
+      }
+    ],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.List\u00601[[GMH_Creative.Models.Usuarios_Proyectos, GMH_Creative, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "System.Boolean",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -530,25 +572,45 @@
     ]
   },
   {
-    "ContainingType": "GMH_Creative.Controllers.Usuarios_ProyectosController",
+    "ContainingType": "GMH_Creative.Controllers.UsuarioProyectoController",
+    "Method": "Get",
+    "RelativePath": "api/UsuarioProyecto",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[GMH_Creative.Models.UsuarioProyecto, GMH_Creative, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GMH_Creative.Controllers.UsuarioProyectoController",
     "Method": "Post",
-    "RelativePath": "api/Usuarios_Proyectos",
+    "RelativePath": "api/UsuarioProyecto",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
     "Parameters": [
       {
         "Name": "usuarioProyecto",
-        "Type": "GMH_Creative.Models.Usuarios_Proyectos",
+        "Type": "GMH_Creative.Models.UsuarioProyecto",
         "IsRequired": true
       }
     ],
     "ReturnTypes": []
   },
   {
-    "ContainingType": "GMH_Creative.Controllers.Usuarios_ProyectosController",
+    "ContainingType": "GMH_Creative.Controllers.UsuarioProyectoController",
     "Method": "Get",
-    "RelativePath": "api/Usuarios_Proyectos/{id}",
+    "RelativePath": "api/UsuarioProyecto/{id}",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -561,7 +623,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "GMH_Creative.Models.Usuarios_Proyectos",
+        "Type": "GMH_Creative.Models.UsuarioProyecto",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -572,9 +634,9 @@
     ]
   },
   {
-    "ContainingType": "GMH_Creative.Controllers.Usuarios_ProyectosController",
+    "ContainingType": "GMH_Creative.Controllers.UsuarioProyectoController",
     "Method": "Put",
-    "RelativePath": "api/Usuarios_Proyectos/{id}",
+    "RelativePath": "api/UsuarioProyecto/{id}",
     "HttpMethod": "PUT",
     "IsController": true,
     "Order": 0,
@@ -586,16 +648,16 @@
       },
       {
         "Name": "usuarioProyecto",
-        "Type": "GMH_Creative.Models.Usuarios_Proyectos",
+        "Type": "GMH_Creative.Models.UsuarioProyecto",
         "IsRequired": true
       }
     ],
     "ReturnTypes": []
   },
   {
-    "ContainingType": "GMH_Creative.Controllers.Usuarios_ProyectosController",
+    "ContainingType": "GMH_Creative.Controllers.UsuarioProyectoController",
     "Method": "Delete",
-    "RelativePath": "api/Usuarios_Proyectos/{id}",
+    "RelativePath": "api/UsuarioProyecto/{id}",
     "HttpMethod": "DELETE",
     "IsController": true,
     "Order": 0,

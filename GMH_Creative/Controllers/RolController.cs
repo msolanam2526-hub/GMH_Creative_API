@@ -6,16 +6,16 @@ namespace GMH_Creative.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
-    public class RolesController : ControllerBase
+    public class RolController : ControllerBase
     {
         // GET: api/Roles
         [HttpGet]
-        public ActionResult<List<Roles>> Get()
+        public ActionResult<List<Rol>> Get()
         {
             string missatgeError = "";
-            ActionResult<List<Roles>> result = null;
+            ActionResult<List<Rol>> result = null;
             SqlDataReader reader;
-            List<Roles> roles = new List<Roles>();
+            List<Rol> roles = new List<Rol>();
 
             SqlCommand sqlCommand = new SqlCommand("SELECT * FROM ROL", BD.Connexio);
 
@@ -27,7 +27,7 @@ namespace GMH_Creative.Controllers
 
                 while (reader.Read())
                 {
-                    Roles rol = new Roles();
+                    Rol rol = new Rol();
 
                     rol.id_rol = Convert.ToInt32(reader["id_rol"]);
                     rol.nombre_rol = reader["nombre_rol"].ToString();
@@ -57,10 +57,10 @@ namespace GMH_Creative.Controllers
 
         // GET api/Roles/5
         [HttpGet("{id}")]
-        public ActionResult<Roles> Get(int id)
+        public ActionResult<Rol> Get(int id)
         {
             string missatgeError = "";
-            ActionResult<Roles> result = null;
+            ActionResult<Rol> result = null;
             SqlDataReader reader;
 
             SqlCommand sqlCommand = new SqlCommand("SELECT * FROM ROL WHERE id_rol = @Id", BD.Connexio);
@@ -75,7 +75,7 @@ namespace GMH_Creative.Controllers
 
                 if (reader.Read())
                 {
-                    Roles rol = new Roles();
+                    Rol rol = new Rol();
 
                     rol.id_rol = Convert.ToInt32(reader["id_rol"]);
                     rol.nombre_rol = reader["nombre_rol"].ToString();
@@ -107,7 +107,7 @@ namespace GMH_Creative.Controllers
 
         // POST api/Roles
         [HttpPost]
-        public ActionResult Post(Roles rol)
+        public ActionResult Post(Rol rol)
         {
             string missatgeError = "";
             ActionResult result = null;
@@ -144,7 +144,7 @@ namespace GMH_Creative.Controllers
 
         // PUT api/Roles/5
         [HttpPut("{id}")]
-        public ActionResult Put(int id, Roles rol)
+        public ActionResult Put(int id, Rol rol)
         {
             string missatgeError = "";
             ActionResult result = null;

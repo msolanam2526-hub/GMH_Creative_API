@@ -10,12 +10,12 @@ namespace GMH_Creative.Controllers
     {
         // GET: api/ProyectoControllers
         [HttpGet]
-        public ActionResult<List<Proyectos>> Get()
+        public ActionResult<List<Proyecto>> Get()
         {
             string missatgeError = "";
-            ActionResult<List<Proyectos>> result = null;
+            ActionResult<List<Proyecto>> result = null;
             SqlDataReader reader;
-            List<Proyectos> proyectos = new List<Proyectos>();
+            List<Proyecto> proyectos = new List<Proyecto>();
 
             SqlCommand sqlCommand = new SqlCommand("SELECT * FROM PROYECTO", BD.Connexio);
 
@@ -27,7 +27,7 @@ namespace GMH_Creative.Controllers
 
                 while (reader.Read())
                 {
-                    Proyectos proyecto = new Proyectos();
+                    Proyecto proyecto = new Proyecto();
 
                     proyecto.id_proyecto = Convert.ToInt32(reader["id_proyecto"]);
                     proyecto.nombre_proyecto = reader["nombre_proyecto"].ToString();
@@ -62,10 +62,10 @@ namespace GMH_Creative.Controllers
 
         // GET api/ProyectoControllers/5
         [HttpGet("{id}")]
-        public ActionResult<Proyectos> Get(int id)
+        public ActionResult<Proyecto> Get(int id)
         {
             string missatgeError = "";
-            ActionResult<Proyectos> result = null;
+            ActionResult<Proyecto> result = null;
             SqlDataReader reader;
 
             SqlCommand sqlCommand = new SqlCommand("SELECT * FROM PROYECTO WHERE id_proyecto = @Id", BD.Connexio);
@@ -80,7 +80,7 @@ namespace GMH_Creative.Controllers
 
                 if (reader.Read())
                 {
-                    Proyectos proyecto = new Proyectos();
+                    Proyecto proyecto = new Proyecto();
 
                     proyecto.id_proyecto = Convert.ToInt32(reader["id_proyecto"]);
                     proyecto.nombre_proyecto = reader["nombre_proyecto"].ToString();
@@ -117,7 +117,7 @@ namespace GMH_Creative.Controllers
 
         // POST api/ProyectoControllers
         [HttpPost]
-        public ActionResult Post(Proyectos proyecto)
+        public ActionResult Post(Proyecto proyecto)
         {
             string missatgeError = "";
             ActionResult result = null;
@@ -157,7 +157,7 @@ namespace GMH_Creative.Controllers
 
         // PUT api/ProyectoControllers/5
         [HttpPut("{id}")]
-        public ActionResult Put(int id, Proyectos proyecto)
+        public ActionResult Put(int id, Proyecto proyecto)
         {
             string missatgeError = "";
             ActionResult result = null;

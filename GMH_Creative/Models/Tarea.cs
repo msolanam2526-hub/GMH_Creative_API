@@ -1,6 +1,6 @@
 ﻿namespace GMH_Creative.Models
 {
-    public class Tareas
+    public class Tarea
     {
         public int id_tarea { get; set; }
         public int id_proyecto { get; set; }

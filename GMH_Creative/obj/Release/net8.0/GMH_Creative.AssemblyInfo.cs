@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GMH_Creative")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1ed87c28c921a6a2580d3bde8f4efd5fc27464fd")]
 [assembly: System.Reflection.AssemblyProductAttribute("GMH_Creative")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GMH_Creative")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

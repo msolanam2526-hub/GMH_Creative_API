@@ -1,6 +1,6 @@
 ﻿namespace GMH_Creative.Models
 {
-    public class Usuarios_Proyectos
+    public class UsuarioProyecto
     {
         public int id_usuario_proyecto { get; set; }
         public int id_usuario { get; set; }

@@ -5,10 +5,10 @@
     "version": "1.0"
   },
   "paths": {
-    "/api/Asignacion_Tareas": {
+    "/api/AsignacionTarea": {
       "get": {
         "tags": [
-          "Asignacion_Tareas"
+          "AsignacionTarea"
         ],
         "responses": {
           "200": {
@@ -18,7 +18,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Asignaciones_Tareas"
+                    "$ref": "#/components/schemas/AsignacionTarea"
                   }
                 }
               },
@@ -26,7 +26,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Asignaciones_Tareas"
+                    "$ref": "#/components/schemas/AsignacionTarea"
                   }
                 }
               },
@@ -34,7 +34,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Asignaciones_Tareas"
+                    "$ref": "#/components/schemas/AsignacionTarea"
                   }
                 }
               }
@@ -44,23 +44,23 @@
       },
       "post": {
         "tags": [
-          "Asignacion_Tareas"
+          "AsignacionTarea"
         ],
         "requestBody": {
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/Asignaciones_Tareas"
+                "$ref": "#/components/schemas/AsignacionTarea"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/Asignaciones_Tareas"
+                "$ref": "#/components/schemas/AsignacionTarea"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/Asignaciones_Tareas"
+                "$ref": "#/components/schemas/AsignacionTarea"
               }
             }
           }
@@ -72,10 +72,10 @@
         }
       }
     },
-    "/api/Asignacion_Tareas/{id_tarea}/{id_usuario_proyecto}": {
+    "/api/AsignacionTarea/{id_tarea}/{id_usuario_proyecto}": {
       "get": {
         "tags": [
-          "Asignacion_Tareas"
+          "AsignacionTarea"
         ],
         "parameters": [
           {
@@ -103,17 +103,17 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "$ref": "#/components/schemas/Asignaciones_Tareas"
+                  "$ref": "#/components/schemas/AsignacionTarea"
                 }
               },
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/Asignaciones_Tareas"
+                  "$ref": "#/components/schemas/AsignacionTarea"
                 }
               },
               "text/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/Asignaciones_Tareas"
+                  "$ref": "#/components/schemas/AsignacionTarea"
                 }
               }
             }
@@ -122,7 +122,7 @@
       },
       "put": {
         "tags": [
-          "Asignacion_Tareas"
+          "AsignacionTarea"
         ],
         "parameters": [
           {
@@ -148,17 +148,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/Asignaciones_Tareas"
+                "$ref": "#/components/schemas/AsignacionTarea"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/Asignaciones_Tareas"
+                "$ref": "#/components/schemas/AsignacionTarea"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/Asignaciones_Tareas"
+                "$ref": "#/components/schemas/AsignacionTarea"
               }
             }
           }
@@ -171,7 +171,7 @@
       },
       "delete": {
         "tags": [
-          "Asignacion_Tareas"
+          "AsignacionTarea"
         ],
         "parameters": [
           {
@@ -213,7 +213,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Proyectos"
+                    "$ref": "#/components/schemas/Proyecto"
                   }
                 }
               },
@@ -221,7 +221,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Proyectos"
+                    "$ref": "#/components/schemas/Proyecto"
                   }
                 }
               },
@@ -229,7 +229,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Proyectos"
+                    "$ref": "#/components/schemas/Proyecto"
                   }
                 }
               }
@@ -245,17 +245,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/Proyectos"
+                "$ref": "#/components/schemas/Proyecto"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/Proyectos"
+                "$ref": "#/components/schemas/Proyecto"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/Proyectos"
+                "$ref": "#/components/schemas/Proyecto"
               }
             }
           }
@@ -289,17 +289,17 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "$ref": "#/components/schemas/Proyectos"
+                  "$ref": "#/components/schemas/Proyecto"
                 }
               },
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/Proyectos"
+                  "$ref": "#/components/schemas/Proyecto"
                 }
               },
               "text/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/Proyectos"
+                  "$ref": "#/components/schemas/Proyecto"
                 }
               }
             }
@@ -325,17 +325,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/Proyectos"
+                "$ref": "#/components/schemas/Proyecto"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/Proyectos"
+                "$ref": "#/components/schemas/Proyecto"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/Proyectos"
+                "$ref": "#/components/schemas/Proyecto"
               }
             }
           }
@@ -368,10 +368,10 @@
         }
       }
     },
-    "/api/Roles": {
+    "/api/Rol": {
       "get": {
         "tags": [
-          "Roles"
+          "Rol"
         ],
         "responses": {
           "200": {
@@ -381,7 +381,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Roles"
+                    "$ref": "#/components/schemas/Rol"
                   }
                 }
               },
@@ -389,7 +389,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Roles"
+                    "$ref": "#/components/schemas/Rol"
                   }
                 }
               },
@@ -397,7 +397,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Roles"
+                    "$ref": "#/components/schemas/Rol"
                   }
                 }
               }
@@ -407,23 +407,23 @@
       },
       "post": {
         "tags": [
-          "Roles"
+          "Rol"
         ],
         "requestBody": {
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/Roles"
+                "$ref": "#/components/schemas/Rol"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/Roles"
+                "$ref": "#/components/schemas/Rol"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/Roles"
+                "$ref": "#/components/schemas/Rol"
               }
             }
           }
@@ -435,10 +435,10 @@
         }
       }
     },
-    "/api/Roles/{id}": {
+    "/api/Rol/{id}": {
       "get": {
         "tags": [
-          "Roles"
+          "Rol"
         ],
         "parameters": [
           {
@@ -457,17 +457,17 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "$ref": "#/components/schemas/Roles"
+                  "$ref": "#/components/schemas/Rol"
                 }
               },
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/Roles"
+                  "$ref": "#/components/schemas/Rol"
                 }
               },
               "text/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/Roles"
+                  "$ref": "#/components/schemas/Rol"
                 }
               }
             }
@@ -476,7 +476,7 @@
       },
       "put": {
         "tags": [
-          "Roles"
+          "Rol"
         ],
         "parameters": [
           {
@@ -493,17 +493,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/Roles"
+                "$ref": "#/components/schemas/Rol"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/Roles"
+                "$ref": "#/components/schemas/Rol"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/Roles"
+                "$ref": "#/components/schemas/Rol"
               }
             }
           }
@@ -516,7 +516,7 @@
       },
       "delete": {
         "tags": [
-          "Roles"
+          "Rol"
         ],
         "parameters": [
           {
@@ -536,10 +536,10 @@
         }
       }
     },
-    "/api/Tareas": {
+    "/api/Tarea": {
       "get": {
         "tags": [
-          "Tareas"
+          "Tarea"
         ],
         "responses": {
           "200": {
@@ -549,7 +549,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Tareas"
+                    "$ref": "#/components/schemas/Tarea"
                   }
                 }
               },
@@ -557,7 +557,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Tareas"
+                    "$ref": "#/components/schemas/Tarea"
                   }
                 }
               },
@@ -565,7 +565,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Tareas"
+                    "$ref": "#/components/schemas/Tarea"
                   }
                 }
               }
@@ -575,23 +575,23 @@
       },
       "post": {
         "tags": [
-          "Tareas"
+          "Tarea"
         ],
         "requestBody": {
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/Tareas"
+                "$ref": "#/components/schemas/Tarea"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/Tareas"
+                "$ref": "#/components/schemas/Tarea"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/Tareas"
+                "$ref": "#/components/schemas/Tarea"
               }
             }
           }
@@ -603,10 +603,10 @@
         }
       }
     },
-    "/api/Tareas/{id}": {
+    "/api/Tarea/{id}": {
       "get": {
         "tags": [
-          "Tareas"
+          "Tarea"
         ],
         "parameters": [
           {
@@ -625,17 +625,17 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "$ref": "#/components/schemas/Tareas"
+                  "$ref": "#/components/schemas/Tarea"
                 }
               },
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/Tareas"
+                  "$ref": "#/components/schemas/Tarea"
                 }
               },
               "text/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/Tareas"
+                  "$ref": "#/components/schemas/Tarea"
                 }
               }
             }
@@ -644,7 +644,7 @@
       },
       "put": {
         "tags": [
-          "Tareas"
+          "Tarea"
         ],
         "parameters": [
           {
@@ -661,17 +661,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/Tareas"
+                "$ref": "#/components/schemas/Tarea"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/Tareas"
+                "$ref": "#/components/schemas/Tarea"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/Tareas"
+                "$ref": "#/components/schemas/Tarea"
               }
             }
           }
@@ -684,7 +684,7 @@
       },
       "delete": {
         "tags": [
-          "Tareas"
+          "Tarea"
         ],
         "parameters": [
           {
@@ -704,10 +704,10 @@
         }
       }
     },
-    "/api/Usuarios_": {
+    "/api/Usuario": {
       "get": {
         "tags": [
-          "Usuarios_"
+          "Usuario"
         ],
         "responses": {
           "200": {
@@ -717,7 +717,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Usuarios"
+                    "$ref": "#/components/schemas/Usuario"
                   }
                 }
               },
@@ -725,7 +725,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Usuarios"
+                    "$ref": "#/components/schemas/Usuario"
                   }
                 }
               },
@@ -733,7 +733,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Usuarios"
+                    "$ref": "#/components/schemas/Usuario"
                   }
                 }
               }
@@ -743,23 +743,23 @@
       },
       "post": {
         "tags": [
-          "Usuarios_"
+          "Usuario"
         ],
         "requestBody": {
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/Usuarios"
+                "$ref": "#/components/schemas/Usuario"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/Usuarios"
+                "$ref": "#/components/schemas/Usuario"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/Usuarios"
+                "$ref": "#/components/schemas/Usuario"
               }
             }
           }
@@ -771,10 +771,10 @@
         }
       }
     },
-    "/api/Usuarios_/{id}": {
+    "/api/Usuario/{id}": {
       "get": {
         "tags": [
-          "Usuarios_"
+          "Usuario"
         ],
         "parameters": [
           {
@@ -793,17 +793,17 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "$ref": "#/components/schemas/Usuarios"
+                  "$ref": "#/components/schemas/Usuario"
                 }
               },
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/Usuarios"
+                  "$ref": "#/components/schemas/Usuario"
                 }
               },
               "text/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/Usuarios"
+                  "$ref": "#/components/schemas/Usuario"
                 }
               }
             }
@@ -812,7 +812,7 @@
       },
       "put": {
         "tags": [
-          "Usuarios_"
+          "Usuario"
         ],
         "parameters": [
           {
@@ -829,17 +829,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/Usuarios"
+                "$ref": "#/components/schemas/Usuario"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/Usuarios"
+                "$ref": "#/components/schemas/Usuario"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/Usuarios"
+                "$ref": "#/components/schemas/Usuario"
               }
             }
           }
@@ -852,7 +852,7 @@
       },
       "delete": {
         "tags": [
-          "Usuarios_"
+          "Usuario"
         ],
         "parameters": [
           {
@@ -872,10 +872,102 @@
         }
       }
     },
-    "/api/Usuarios_Proyectos": {
+    "/api/Usuario/{email}": {
       "get": {
         "tags": [
-          "Usuarios_Proyectos"
+          "Usuario"
+        ],
+        "parameters": [
+          {
+            "name": "email",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Usuario"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Usuario"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Usuario"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Usuario/{nombre_usuario, contrasena_string}": {
+      "get": {
+        "tags": [
+          "Usuario"
+        ],
+        "parameters": [
+          {
+            "name": "email",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "contrasena_string",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "nombre_usuario, contrasena_string",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "boolean"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "boolean"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "boolean"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/UsuarioProyecto": {
+      "get": {
+        "tags": [
+          "UsuarioProyecto"
         ],
         "responses": {
           "200": {
@@ -885,7 +977,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Usuarios_Proyectos"
+                    "$ref": "#/components/schemas/UsuarioProyecto"
                   }
                 }
               },
@@ -893,7 +985,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Usuarios_Proyectos"
+                    "$ref": "#/components/schemas/UsuarioProyecto"
                   }
                 }
               },
@@ -901,7 +993,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Usuarios_Proyectos"
+                    "$ref": "#/components/schemas/UsuarioProyecto"
                   }
                 }
               }
@@ -911,23 +1003,23 @@
       },
       "post": {
         "tags": [
-          "Usuarios_Proyectos"
+          "UsuarioProyecto"
         ],
         "requestBody": {
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/Usuarios_Proyectos"
+                "$ref": "#/components/schemas/UsuarioProyecto"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/Usuarios_Proyectos"
+                "$ref": "#/components/schemas/UsuarioProyecto"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/Usuarios_Proyectos"
+                "$ref": "#/components/schemas/UsuarioProyecto"
               }
             }
           }
@@ -939,10 +1031,10 @@
         }
       }
     },
-    "/api/Usuarios_Proyectos/{id}": {
+    "/api/UsuarioProyecto/{id}": {
       "get": {
         "tags": [
-          "Usuarios_Proyectos"
+          "UsuarioProyecto"
         ],
         "parameters": [
           {
@@ -961,17 +1053,17 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "$ref": "#/components/schemas/Usuarios_Proyectos"
+                  "$ref": "#/components/schemas/UsuarioProyecto"
                 }
               },
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/Usuarios_Proyectos"
+                  "$ref": "#/components/schemas/UsuarioProyecto"
                 }
               },
               "text/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/Usuarios_Proyectos"
+                  "$ref": "#/components/schemas/UsuarioProyecto"
                 }
               }
             }
@@ -980,7 +1072,7 @@
       },
       "put": {
         "tags": [
-          "Usuarios_Proyectos"
+          "UsuarioProyecto"
         ],
         "parameters": [
           {
@@ -997,17 +1089,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/Usuarios_Proyectos"
+                "$ref": "#/components/schemas/UsuarioProyecto"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/Usuarios_Proyectos"
+                "$ref": "#/components/schemas/UsuarioProyecto"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/Usuarios_Proyectos"
+                "$ref": "#/components/schemas/UsuarioProyecto"
               }
             }
           }
@@ -1020,7 +1112,7 @@
       },
       "delete": {
         "tags": [
-          "Usuarios_Proyectos"
+          "UsuarioProyecto"
         ],
         "parameters": [
           {
@@ -1082,7 +1174,7 @@
   },
   "components": {
     "schemas": {
-      "Asignaciones_Tareas": {
+      "AsignacionTarea": {
         "type": "object",
         "properties": {
           "id_tarea": {
@@ -1101,7 +1193,7 @@
         },
         "additionalProperties": false
       },
-      "Proyectos": {
+      "Proyecto": {
         "type": "object",
         "properties": {
           "id_proyecto": {
@@ -1137,7 +1229,7 @@
         },
         "additionalProperties": false
       },
-      "Roles": {
+      "Rol": {
         "type": "object",
         "properties": {
           "id_rol": {
@@ -1151,7 +1243,7 @@
         },
         "additionalProperties": false
       },
-      "Tareas": {
+      "Tarea": {
         "type": "object",
         "properties": {
           "id_tarea": {
@@ -1207,12 +1299,13 @@
         },
         "additionalProperties": false
       },
-      "Usuarios": {
+      "Usuario": {
         "type": "object",
         "properties": {
           "id_usuario": {
             "type": "integer",
-            "format": "int32"
+            "format": "int32",
+            "nullable": true
           },
           "nombre_usuario": {
             "type": "string",
@@ -1222,7 +1315,7 @@
             "type": "string",
             "nullable": true
           },
-          "contrasenya": {
+          "contrasena": {
             "type": "string",
             "nullable": true
           },
@@ -1242,7 +1335,7 @@
         },
         "additionalProperties": false
       },
-      "Usuarios_Proyectos": {
+      "UsuarioProyecto": {
         "type": "object",
         "properties": {
           "id_usuario_proyecto": {

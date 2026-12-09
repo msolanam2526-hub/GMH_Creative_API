@@ -6,18 +6,18 @@ namespace GMH_Creative.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
-    public class Asignacion_TareasController : ControllerBase
+    public class UsuarioProyectoController : ControllerBase
     {
-        // GET: api/Asignacion_Tareas
+        // GET: api/Usuarios_Proyectos
         [HttpGet]
-        public ActionResult<List<Asignaciones_Tareas>> Get()
+        public ActionResult<List<UsuarioProyecto>> Get()
         {
             string missatgeError = "";
-            ActionResult<List<Asignaciones_Tareas>> result = null;
+            ActionResult<List<UsuarioProyecto>> result = null;
             SqlDataReader reader;
-            List<Asignaciones_Tareas> asignaciones = new List<Asignaciones_Tareas>();
+            List<UsuarioProyecto> usuariosProyectos = new List<UsuarioProyecto>();
 
-            SqlCommand sqlCommand = new SqlCommand("SELECT * FROM ASIGNACION_TAREA", BD.Connexio);
+            SqlCommand sqlCommand = new SqlCommand("SELECT * FROM USUARIO_PROYECTO", BD.Connexio);
 
             try
             {
@@ -27,18 +27,19 @@ namespace GMH_Creative.Controllers
 
                 while (reader.Read())
                 {
-                    Asignaciones_Tareas asignacion = new Asignaciones_Tareas();
+                    UsuarioProyecto usuarioProyecto = new UsuarioProyecto();
 
-                    asignacion.id_tarea = Convert.ToInt32(reader["id_tarea"]);
-                    asignacion.id_usuario_proyecto = Convert.ToInt32(reader["id_usuario_proyecto"]);
-                    asignacion.fecha_asignacion = reader["fecha_asignacion"] != DBNull.Value ? Convert.ToDateTime(reader["fecha_asignacion"]) : null;
+                    usuarioProyecto.id_usuario_proyecto = Convert.ToInt32(reader["id_usuario_proyecto"]);
+                    usuarioProyecto.id_usuario = Convert.ToInt32(reader["id_usuario"]);
+                    usuarioProyecto.id_proyecto = Convert.ToInt32(reader["id_proyecto"]);
+                    usuarioProyecto.fecha_asignacion = reader["fecha_asignacion"] != DBNull.Value ? Convert.ToDateTime(reader["fecha_asignacion"]) : null;
 
-                    asignaciones.Add(asignacion);
+                    usuariosProyectos.Add(usuarioProyecto);
                 }
 
                 BD.Connexio.Close();
 
-                result = Ok(asignaciones);
+                result = Ok(usuariosProyectos);
             }
             catch (SqlException sqlException)
             {
@@ -56,18 +57,17 @@ namespace GMH_Creative.Controllers
             return result;
         }
 
-        // GET api/Asignacion_Tareas/1/2
-        [HttpGet("{id_tarea}/{id_usuario_proyecto}")]
-        public ActionResult<Asignaciones_Tareas> Get(int id_tarea, int id_usuario_proyecto)
+        // GET api/Usuarios_Proyectos/5
+        [HttpGet("{id}")]
+        public ActionResult<UsuarioProyecto> Get(int id)
         {
             string missatgeError = "";
-            ActionResult<Asignaciones_Tareas> result = null;
+            ActionResult<UsuarioProyecto> result = null;
             SqlDataReader reader;
 
-            SqlCommand sqlCommand = new SqlCommand("SELECT * FROM ASIGNACION_TAREA WHERE id_tarea = @id_tarea AND id_usuario_proyecto = @id_usuario_proyecto", BD.Connexio);
+            SqlCommand sqlCommand = new SqlCommand("SELECT * FROM USUARIO_PROYECTO WHERE id_usuario_proyecto = @Id", BD.Connexio);
             sqlCommand.Parameters.Clear();
-            sqlCommand.Parameters.AddWithValue("@id_tarea", id_tarea);
-            sqlCommand.Parameters.AddWithValue("@id_usuario_proyecto", id_usuario_proyecto);
+            sqlCommand.Parameters.AddWithValue("@Id", id);
 
             try
             {
@@ -77,17 +77,18 @@ namespace GMH_Creative.Controllers
 
                 if (reader.Read())
                 {
-                    Asignaciones_Tareas asignacion = new Asignaciones_Tareas();
+                    UsuarioProyecto usuarioProyecto = new UsuarioProyecto();
 
-                    asignacion.id_tarea = Convert.ToInt32(reader["id_tarea"]);
-                    asignacion.id_usuario_proyecto = Convert.ToInt32(reader["id_usuario_proyecto"]);
-                    asignacion.fecha_asignacion = reader["fecha_asignacion"] != DBNull.Value ? Convert.ToDateTime(reader["fecha_asignacion"]) : null;
+                    usuarioProyecto.id_usuario_proyecto = Convert.ToInt32(reader["id_usuario_proyecto"]);
+                    usuarioProyecto.id_usuario = Convert.ToInt32(reader["id_usuario"]);
+                    usuarioProyecto.id_proyecto = Convert.ToInt32(reader["id_proyecto"]);
+                    usuarioProyecto.fecha_asignacion = reader["fecha_asignacion"] != DBNull.Value ? Convert.ToDateTime(reader["fecha_asignacion"]) : null;
 
-                    result = Ok(asignacion);
+                    result = Ok(usuarioProyecto);
                 }
                 else
                 {
-                    result = NotFound(new { missatgeError = "Assignació de tasca no trobada." });
+                    result = NotFound(new { missatgeError = "Assignació de projecte no trobada." });
                 }
 
                 BD.Connexio.Close();
@@ -108,17 +109,17 @@ namespace GMH_Creative.Controllers
             return result;
         }
 
-        // POST api/Asignacion_Tareas
+        // POST api/Usuarios_Proyectos
         [HttpPost]
-        public ActionResult Post(Asignaciones_Tareas asignacion)
+        public ActionResult Post(UsuarioProyecto usuarioProyecto)
         {
             string missatgeError = "";
             ActionResult result = null;
 
-            SqlCommand sqlCommand = new SqlCommand("INSERT INTO ASIGNACION_TAREA (id_tarea, id_usuario_proyecto) VALUES (@id_tarea, @id_usuario_proyecto)", BD.Connexio);
+            SqlCommand sqlCommand = new SqlCommand("INSERT INTO USUARIO_PROYECTO (id_usuario, id_proyecto) VALUES (@id_usuario, @id_proyecto)", BD.Connexio);
             sqlCommand.Parameters.Clear();
-            sqlCommand.Parameters.AddWithValue("@id_tarea", asignacion.id_tarea);
-            sqlCommand.Parameters.AddWithValue("@id_usuario_proyecto", asignacion.id_usuario_proyecto);
+            sqlCommand.Parameters.AddWithValue("@id_usuario", usuarioProyecto.id_usuario);
+            sqlCommand.Parameters.AddWithValue("@id_proyecto", usuarioProyecto.id_proyecto);
 
             try
             {
@@ -128,7 +129,7 @@ namespace GMH_Creative.Controllers
 
                 BD.Connexio.Close();
 
-                result = Ok(new { missatge = "Asignacion de tarea afegida correctament" });
+                result = Ok(new { missatge = "Usuario proyecto afegit correctament" });
             }
             catch (SqlException sqlException)
             {
@@ -146,19 +147,18 @@ namespace GMH_Creative.Controllers
             return result;
         }
 
-        // PUT api/Asignacion_Tareas/1/2
-        [HttpPut("{id_tarea}/{id_usuario_proyecto}")]
-        public ActionResult Put(int id_tarea, int id_usuario_proyecto, Asignaciones_Tareas asignacion)
+        // PUT api/Usuarios_Proyectos/5
+        [HttpPut("{id}")]
+        public ActionResult Put(int id, UsuarioProyecto usuarioProyecto)
         {
             string missatgeError = "";
             ActionResult result = null;
 
-            SqlCommand sqlCommand = new SqlCommand("UPDATE ASIGNACION_TAREA SET id_tarea = @id_tarea_nueva, id_usuario_proyecto = @id_usuario_proyecto_nuevo WHERE id_tarea = @id_tarea AND id_usuario_proyecto = @id_usuario_proyecto", BD.Connexio);
+            SqlCommand sqlCommand = new SqlCommand("UPDATE USUARIO_PROYECTO SET id_usuario = @id_usuario, id_proyecto = @id_proyecto WHERE id_usuario_proyecto = @Id", BD.Connexio);
             sqlCommand.Parameters.Clear();
-            sqlCommand.Parameters.AddWithValue("@id_tarea_nueva", asignacion.id_tarea);
-            sqlCommand.Parameters.AddWithValue("@id_usuario_proyecto_nuevo", asignacion.id_usuario_proyecto);
-            sqlCommand.Parameters.AddWithValue("@id_tarea", id_tarea);
-            sqlCommand.Parameters.AddWithValue("@id_usuario_proyecto", id_usuario_proyecto);
+            sqlCommand.Parameters.AddWithValue("@id_usuario", usuarioProyecto.id_usuario);
+            sqlCommand.Parameters.AddWithValue("@id_proyecto", usuarioProyecto.id_proyecto);
+            sqlCommand.Parameters.AddWithValue("@Id", id);
 
             try
             {
@@ -168,7 +168,7 @@ namespace GMH_Creative.Controllers
 
                 BD.Connexio.Close();
 
-                result = Ok(new { missatge = "Asignacion de tarea modificat correctament" });
+                result = Ok(new { missatge = "Usuario proyecto modificat correctament" });
             }
             catch (SqlException sqlException)
             {
@@ -186,17 +186,16 @@ namespace GMH_Creative.Controllers
             return result;
         }
 
-        // DELETE api/Asignacion_Tareas/1/2
-        [HttpDelete("{id_tarea}/{id_usuario_proyecto}")]
-        public ActionResult Delete(int id_tarea, int id_usuario_proyecto)
+        // DELETE api/Usuarios_Proyectos/5
+        [HttpDelete("{id}")]
+        public ActionResult Delete(int id)
         {
             string missatgeError = "";
             ActionResult result = null;
 
-            SqlCommand sqlCommand = new SqlCommand("DELETE FROM ASIGNACION_TAREA WHERE id_tarea = @id_tarea AND id_usuario_proyecto = @id_usuario_proyecto", BD.Connexio);
+            SqlCommand sqlCommand = new SqlCommand("DELETE FROM USUARIO_PROYECTO WHERE id_usuario_proyecto = @Id", BD.Connexio);
             sqlCommand.Parameters.Clear();
-            sqlCommand.Parameters.AddWithValue("@id_tarea", id_tarea);
-            sqlCommand.Parameters.AddWithValue("@id_usuario_proyecto", id_usuario_proyecto);
+            sqlCommand.Parameters.AddWithValue("@Id", id);
 
             try
             {
@@ -206,7 +205,7 @@ namespace GMH_Creative.Controllers
 
                 BD.Connexio.Close();
 
-                result = Ok(new { missatge = "Asignacion de tarea eliminat correctament" });
+                result = Ok(new { missatge = "Usuario proyecto eliminat correctament" });
             }
             catch (SqlException sqlException)
             {

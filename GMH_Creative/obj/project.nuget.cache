@@ -1,9 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "wj3EiU/OSbc=",
+  "dgSpecHash": "UgyrGdymBpM=",
   "success": true,
-  "projectFilePath": "C:\\Users\\CEP-TARDA\\Desktop\\Projecte Intermodular 1\\Projecte Intermodular 1\\api\\GMH_Creative\\GMH_Creative\\GMH_Creative.csproj",
+  "projectFilePath": "C:\\Users\\CEP-TARDA\\Desktop\\GMH_Creative\\GMH_CreativeAPI\\GMH_Creative\\GMH_Creative.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\CEP-TARDA\\.nuget\\packages\\bcrypt.net-next\\4.2.0\\bcrypt.net-next.4.2.0.nupkg.sha512",
     "C:\\Users\\CEP-TARDA\\.nuget\\packages\\microsoft.bcl.cryptography\\8.0.0\\microsoft.bcl.cryptography.8.0.0.nupkg.sha512",
     "C:\\Users\\CEP-TARDA\\.nuget\\packages\\microsoft.data.sqlclient\\7.1.1\\microsoft.data.sqlclient.7.1.1.nupkg.sha512",
     "C:\\Users\\CEP-TARDA\\.nuget\\packages\\microsoft.data.sqlclient.extensions.abstractions\\7.1.1\\microsoft.data.sqlclient.extensions.abstractions.7.1.1.nupkg.sha512",

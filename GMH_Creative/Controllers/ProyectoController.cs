@@ -6,7 +6,7 @@ namespace GMH_Creative.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
-    public class ProyectoControllers : ControllerBase
+    public class ProyectoController : ControllerBase
     {
         // GET: api/ProyectoControllers
         [HttpGet]
@@ -33,7 +33,7 @@ namespace GMH_Creative.Controllers
                     proyecto.nombre_proyecto = reader["nombre_proyecto"].ToString();
                     proyecto.descripcion = reader["descripcion"].ToString();
                     proyecto.estado_proyecto = reader["estado_proyecto"].ToString();
-                    proyecto.id_usuario = Convert.ToInt32(reader["id_usuario"]);
+                    proyecto.id_usuario_creador = Convert.ToInt32(reader["id_usuario"]);
                     proyecto.fecha_creacion = reader["fecha_creacion"] != DBNull.Value ? Convert.ToDateTime(reader["fecha_creacion"]) : null;
                     proyecto.fecha_finalizacion = reader["fecha_finalizacion"] != DBNull.Value ? Convert.ToDateTime(reader["fecha_finalizacion"]) : null;
 
@@ -86,7 +86,7 @@ namespace GMH_Creative.Controllers
                     proyecto.nombre_proyecto = reader["nombre_proyecto"].ToString();
                     proyecto.descripcion = reader["descripcion"].ToString();
                     proyecto.estado_proyecto = reader["estado_proyecto"].ToString();
-                    proyecto.id_usuario = Convert.ToInt32(reader["id_usuario"]);
+                    proyecto.id_usuario_creador = Convert.ToInt32(reader["id_usuario"]);
                     proyecto.fecha_creacion = reader["fecha_creacion"] != DBNull.Value ? Convert.ToDateTime(reader["fecha_creacion"]) : null;
                     proyecto.fecha_finalizacion = reader["fecha_finalizacion"] != DBNull.Value ? Convert.ToDateTime(reader["fecha_finalizacion"]) : null;
 
@@ -127,7 +127,7 @@ namespace GMH_Creative.Controllers
             sqlCommand.Parameters.AddWithValue("@nombre_proyecto", proyecto.nombre_proyecto);
             sqlCommand.Parameters.AddWithValue("@descripcion", proyecto.descripcion);
             sqlCommand.Parameters.AddWithValue("@estado_proyecto", proyecto.estado_proyecto);
-            sqlCommand.Parameters.AddWithValue("@id_usuario", proyecto.id_usuario);
+            sqlCommand.Parameters.AddWithValue("@id_usuario", proyecto.id_usuario_creador);
 
             try
             {
@@ -167,7 +167,7 @@ namespace GMH_Creative.Controllers
             sqlCommand.Parameters.AddWithValue("@nombre_proyecto", proyecto.nombre_proyecto);
             sqlCommand.Parameters.AddWithValue("@descripcion", proyecto.descripcion);
             sqlCommand.Parameters.AddWithValue("@estado_proyecto", proyecto.estado_proyecto);
-            sqlCommand.Parameters.AddWithValue("@id_usuario", proyecto.id_usuario);
+            sqlCommand.Parameters.AddWithValue("@id_usuario", proyecto.id_usuario_creador);
             sqlCommand.Parameters.AddWithValue("@fecha_finalizacion", (object?)proyecto.fecha_finalizacion ?? DBNull.Value);
             sqlCommand.Parameters.AddWithValue("@Id", id);
 

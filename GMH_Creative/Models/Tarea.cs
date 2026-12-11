@@ -12,7 +12,7 @@
         public double horas_invertidas { get; set; }
         public string? apuntes { get; set; }
         public DateTime? fecha_creacion { get; set; }
-        public DateTime fecha_limite { get; set; }
+        public DateTime? fecha_limite { get; set; }
         public DateTime? fecha_finalizacion { get; set; }
     }
 }

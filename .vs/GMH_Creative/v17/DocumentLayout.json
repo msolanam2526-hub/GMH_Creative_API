@@ -3,16 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\CEP-TARDA\\Desktop\\GMH_Creative\\GMH_CreativeAPI\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|c:\\users\\cep-tarda\\desktop\\gmh_creative\\gmh_creativeapi\\gmh_creative\\controllers\\proyectocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|solutionrelative:gmh_creative\\controllers\\proyectocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|c:\\users\\cep-tarda\\desktop\\gmh_creative\\gmh_creativeapi\\gmh_creative\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|solutionrelative:gmh_creative\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|c:\\users\\cep-tarda\\desktop\\gmh_creative\\gmh_creativeapi\\gmh_creative\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|solutionrelative:gmh_creative\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|c:\\users\\cep-tarda\\desktop\\gmh_creative\\gmh_creativeapi\\gmh_creative\\models\\bd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4BCCEB7-8CE9-439F-83DF-DA916871E807}|GMH_Creative\\GMH_Creative.csproj|solutionrelative:gmh_creative\\models\\bd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,44 +18,33 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "UsuarioController.cs",
               "DocumentMoniker": "C:\\Users\\CEP-TARDA\\Desktop\\GMH_Creative\\GMH_CreativeAPI\\GMH_Creative\\Controllers\\UsuarioController.cs",
               "RelativeDocumentMoniker": "GMH_Creative\\Controllers\\UsuarioController.cs",
               "ToolTip": "C:\\Users\\CEP-TARDA\\Desktop\\GMH_Creative\\GMH_CreativeAPI\\GMH_Creative\\Controllers\\UsuarioController.cs",
               "RelativeToolTip": "GMH_Creative\\Controllers\\UsuarioController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAN0AAAAAAAAAAAAIwOkAAACiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T16:41:06.11Z",
+              "WhenOpened": "2026-12-11T15:15:33.737Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Usuario.cs",
-              "DocumentMoniker": "C:\\Users\\CEP-TARDA\\Desktop\\GMH_Creative\\GMH_CreativeAPI\\GMH_Creative\\Models\\Usuario.cs",
-              "RelativeDocumentMoniker": "GMH_Creative\\Models\\Usuario.cs",
-              "ToolTip": "C:\\Users\\CEP-TARDA\\Desktop\\GMH_Creative\\GMH_CreativeAPI\\GMH_Creative\\Models\\Usuario.cs",
-              "RelativeToolTip": "GMH_Creative\\Models\\Usuario.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA1AAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "ProyectoController.cs",
+              "DocumentMoniker": "C:\\Users\\CEP-TARDA\\Desktop\\GMH_Creative\\GMH_CreativeAPI\\GMH_Creative\\Controllers\\ProyectoController.cs",
+              "RelativeDocumentMoniker": "GMH_Creative\\Controllers\\ProyectoController.cs",
+              "ToolTip": "C:\\Users\\CEP-TARDA\\Desktop\\GMH_Creative\\GMH_CreativeAPI\\GMH_Creative\\Controllers\\ProyectoController.cs",
+              "RelativeToolTip": "GMH_Creative\\Controllers\\ProyectoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAABYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T16:33:25.654Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "BD.cs",
-              "DocumentMoniker": "C:\\Users\\CEP-TARDA\\Desktop\\GMH_Creative\\GMH_CreativeAPI\\GMH_Creative\\Models\\BD.cs",
-              "RelativeDocumentMoniker": "GMH_Creative\\Models\\BD.cs",
-              "ToolTip": "C:\\Users\\CEP-TARDA\\Desktop\\GMH_Creative\\GMH_CreativeAPI\\GMH_Creative\\Models\\BD.cs",
-              "RelativeToolTip": "GMH_Creative\\Models\\BD.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T16:18:01.022Z"
+              "WhenOpened": "2026-12-11T15:15:10.243Z",
+              "EditorCaption": ""
             }
           ]
         }

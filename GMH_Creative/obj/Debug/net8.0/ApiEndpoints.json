@@ -474,21 +474,26 @@
   },
   {
     "ContainingType": "GMH_Creative.Controllers.UsuarioController",
-    "Method": "Get",
-    "RelativePath": "api/Usuario/{id}",
+    "Method": "ComprobarContrasena",
+    "RelativePath": "api/Usuario/{email}/{contrasena_string}",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
     "Parameters": [
       {
-        "Name": "id",
-        "Type": "System.Int32",
+        "Name": "email",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "contrasena_string",
+        "Type": "System.String",
         "IsRequired": true
       }
     ],
     "ReturnTypes": [
       {
-        "Type": "GMH_Creative.Models.Usuario",
+        "Type": "System.Boolean",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -534,42 +539,6 @@
       }
     ],
     "ReturnTypes": []
-  },
-  {
-    "ContainingType": "GMH_Creative.Controllers.UsuarioController",
-    "Method": "ComprobarContrasena",
-    "RelativePath": "api/Usuario/{nombre_usuario, contrasena_string}",
-    "HttpMethod": "GET",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "email",
-        "Type": "System.String",
-        "IsRequired": false
-      },
-      {
-        "Name": "contrasena_string",
-        "Type": "System.String",
-        "IsRequired": false
-      },
-      {
-        "Name": "nombre_usuario, contrasena_string",
-        "Type": "",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": [
-      {
-        "Type": "System.Boolean",
-        "MediaTypes": [
-          "text/plain",
-          "application/json",
-          "text/json"
-        ],
-        "StatusCode": 200
-      }
-    ]
   },
   {
     "ContainingType": "GMH_Creative.Controllers.UsuarioProyectoController",

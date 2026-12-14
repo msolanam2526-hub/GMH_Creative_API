@@ -200,10 +200,10 @@
         }
       }
     },
-    "/api/ProyectoControllers": {
+    "/api/Proyecto": {
       "get": {
         "tags": [
-          "ProyectoControllers"
+          "Proyecto"
         ],
         "responses": {
           "200": {
@@ -239,7 +239,7 @@
       },
       "post": {
         "tags": [
-          "ProyectoControllers"
+          "Proyecto"
         ],
         "requestBody": {
           "content": {
@@ -267,10 +267,10 @@
         }
       }
     },
-    "/api/ProyectoControllers/{id}": {
+    "/api/Proyecto/{id}": {
       "get": {
         "tags": [
-          "ProyectoControllers"
+          "Proyecto"
         ],
         "parameters": [
           {
@@ -308,7 +308,7 @@
       },
       "put": {
         "tags": [
-          "ProyectoControllers"
+          "Proyecto"
         ],
         "parameters": [
           {
@@ -348,7 +348,7 @@
       },
       "delete": {
         "tags": [
-          "ProyectoControllers"
+          "Proyecto"
         ],
         "parameters": [
           {
@@ -364,6 +364,44 @@
         "responses": {
           "200": {
             "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Proyecto/con-usuarios": {
+      "get": {
+        "tags": [
+          "Proyecto"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Proyecto"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Proyecto"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Proyecto"
+                  }
+                }
+              }
+            }
           }
         }
       }
@@ -808,6 +846,45 @@
             }
           }
         }
+      },
+      "put": {
+        "tags": [
+          "Usuario"
+        ],
+        "parameters": [
+          {
+            "name": "email",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Usuario"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Usuario"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Usuario"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
       }
     },
     "/api/Usuario/{email}/{contrasena_string}": {
@@ -858,46 +935,6 @@
       }
     },
     "/api/Usuario/{id}": {
-      "put": {
-        "tags": [
-          "Usuario"
-        ],
-        "parameters": [
-          {
-            "name": "id",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "integer",
-              "format": "int32"
-            }
-          }
-        ],
-        "requestBody": {
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/Usuario"
-              }
-            },
-            "text/json": {
-              "schema": {
-                "$ref": "#/components/schemas/Usuario"
-              }
-            },
-            "application/*+json": {
-              "schema": {
-                "$ref": "#/components/schemas/Usuario"
-              }
-            }
-          }
-        },
-        "responses": {
-          "200": {
-            "description": "OK"
-          }
-        }
-      },
       "delete": {
         "tags": [
           "Usuario"
@@ -1172,14 +1209,6 @@
             "type": "integer",
             "format": "int32"
           },
-          "lista_id_usuario": {
-            "type": "array",
-            "items": {
-              "type": "integer",
-              "format": "int32"
-            },
-            "nullable": true
-          },
           "fecha_creacion": {
             "type": "string",
             "format": "date-time",
@@ -1188,6 +1217,13 @@
           "fecha_finalizacion": {
             "type": "string",
             "format": "date-time",
+            "nullable": true
+          },
+          "usuarios_asignados": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Usuario"
+            },
             "nullable": true
           }
         },

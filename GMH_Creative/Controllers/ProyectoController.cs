@@ -115,6 +115,87 @@ namespace GMH_Creative.Controllers
             return result;
         }
 
+        // GET: api/Proyecto/con-usuarios
+[HttpGet("con-usuarios")]
+public ActionResult<List<Proyecto>> GetProyectosConUsers()
+{
+    string missatgeError = "";
+    ActionResult<List<Proyecto>> result = null;
+    SqlDataReader reader;
+    Dictionary<int, Proyecto> proyectosDic = new Dictionary<int, Proyecto>();
+
+    string query = @"
+        SELECT 
+            p.id_proyecto, p.nombre_proyecto, p.descripcion, p.estado_proyecto,
+            p.id_usuario AS id_usuario_creador, p.fecha_creacion AS proyecto_fecha_creacion,
+            p.fecha_finalizacion,
+            u.id_usuario, u.nombre_usuario, u.email, u.idioma_preferido, u.id_rol,
+            u.fecha_creacion AS usuario_fecha_creacion
+        FROM PROYECTO p
+        LEFT JOIN USUARIO_PROYECTO up ON p.id_proyecto = up.id_proyecto
+        LEFT JOIN USUARIO u ON up.id_usuario = u.id_usuario";
+
+    SqlCommand sqlCommand = new SqlCommand(query, BD.Connexio);
+
+    try
+    {
+        BD.Connexio.Open();
+
+        reader = sqlCommand.ExecuteReader();
+
+        while (reader.Read())
+        {
+            int idProyecto = Convert.ToInt32(reader["id_proyecto"]);
+          
+            if (!proyectosDic.ContainsKey(idProyecto))
+            {
+                Proyecto proyecto = new Proyecto();
+                proyecto.id_proyecto = idProyecto;
+                proyecto.nombre_proyecto = reader["nombre_proyecto"].ToString();
+                proyecto.descripcion = reader["descripcion"] != DBNull.Value ? reader["descripcion"].ToString() : "";
+                proyecto.estado_proyecto = reader["estado_proyecto"].ToString();
+                proyecto.id_usuario_creador = Convert.ToInt32(reader["id_usuario_creador"]);
+                proyecto.fecha_creacion = reader["proyecto_fecha_creacion"] != DBNull.Value ? Convert.ToDateTime(reader["proyecto_fecha_creacion"]) : null;
+                proyecto.fecha_finalizacion = reader["fecha_finalizacion"] != DBNull.Value ? Convert.ToDateTime(reader["fecha_finalizacion"]) : null;
+
+                proyectosDic.Add(idProyecto, proyecto);
+            }
+          
+            if (reader["id_usuario"] != DBNull.Value)
+            {
+                Usuario usuario = new Usuario();
+                usuario.id_usuario = Convert.ToInt32(reader["id_usuario"]);
+                usuario.nombre_usuario = reader["nombre_usuario"].ToString();
+                usuario.email = reader["email"].ToString();
+                usuario.contrasena = ""; 
+                usuario.idioma_preferido = reader["idioma_preferido"].ToString();
+                usuario.id_rol = Convert.ToInt32(reader["id_rol"]);
+                usuario.fecha_creacion = reader["usuario_fecha_creacion"] != DBNull.Value ? Convert.ToDateTime(reader["usuario_fecha_creacion"]): null;
+
+                proyectosDic[idProyecto].usuarios_asignados.Add(usuario);
+            }
+        }
+
+        BD.Connexio.Close();
+
+        result = Ok(proyectosDic.Values.ToList());
+    }
+    catch (SqlException sqlException)
+    {
+        missatgeError = BdController.MissatgeError(sqlException);
+        result = BadRequest(new { missatgeError = missatgeError });
+    }
+    finally
+    {
+        if (BD.Connexio.State == System.Data.ConnectionState.Open)
+        {
+            BD.Connexio.Close();
+        }
+    }
+
+    return result;
+}
+
         // POST api/ProyectoControllers
         [HttpPost]
         public ActionResult Post(Proyecto proyecto)

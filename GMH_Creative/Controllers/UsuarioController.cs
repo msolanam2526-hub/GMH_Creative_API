@@ -231,15 +231,16 @@ namespace GMH_Creative.Controllers
                 string missatgeError = "";
                 ActionResult result = null;
 
-                SqlCommand sqlCommand = new SqlCommand("UPDATE USUARIO SET nombre_usuario = @nombre_usuario, email = @email, contrasenya = @contrasenya, idioma_preferido = @idioma_preferido, id_rol = @id_rol WHERE email = @Email", BD.Connexio);
+                SqlCommand sqlCommand = new SqlCommand("UPDATE USUARIO SET nombre_usuario = @nombre_usuario, email = @nuevo_email, contrasenya = @contrasenya, idioma_preferido = @idioma_preferido, id_rol = @id_rol WHERE email = @Email", BD.Connexio);
                 sqlCommand.Parameters.Clear();
                 sqlCommand.Parameters.AddWithValue("@nombre_usuario", usuario.nombre_usuario);
-                sqlCommand.Parameters.AddWithValue("@email", usuario.email);
+                sqlCommand.Parameters.AddWithValue("@nuevo_email", usuario.email);
                 sqlCommand.Parameters.AddWithValue("@contrasenya", usuario.contrasena);
                 sqlCommand.Parameters.AddWithValue("@idioma_preferido", usuario.idioma_preferido);
-                sqlCommand.Parameters.AddWithValue("@id_rol", usuario.id_rol);               
+                sqlCommand.Parameters.AddWithValue("@id_rol", usuario.id_rol);
+                sqlCommand.Parameters.AddWithValue("@Email", usuario.email);
 
-                try
+            try
                 {
                     BD.Connexio.Open();
 
